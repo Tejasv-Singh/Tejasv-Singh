@@ -1,100 +1,66 @@
-<h1 align="center">Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
-<a href="#"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Tejasv+here;Electrical+Engineering+Student;Open+Source;Agentic+AI+Developer;Electrothon+8.0+Lead+Organizer"></a>
+<p>
+<a href="header.py">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejasv-Singh/Tejasv-Singh/main/header-dark.svg">
+    <img alt="TEJASV, spelled out by the high ground left in a flooding valley while small agents climb to safety" src="https://raw.githubusercontent.com/Tejasv-Singh/Tejasv-Singh/main/header-light.svg" width="100%">
+  </picture>
+</a>
 </p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-</div>
+<sub>A flood model, <a href="header.py">run in Mesa</a>. Everyone makes it.</sub>
 
-## 🚀 About Me
-I'm a third-year Electrical Engineering student at NIT Hamirpur, passionate about blending quantitative finance with autonomous agentic systems.
+I'm Tejasv. I take a feature from idea to production, and I own what happens next, including the part where it breaks.
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+I'm a final-year electrical engineering student at NIT Hamirpur. I want to join a small startup early, work remotely, and be the person a feature belongs to. If you're building one, [email me](mailto:tejasvhada1@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/tejasv-singh-hada/) or [X](https://x.com/tejasv_hada).
 
-### What I Do
-- 📈 **Quant Enthusiast**: Developing RL-driven allocation systems (Nexora) and volatility strategy decks.
-- 🤖 **AI Engineer**: Building autonomous multi-agent systems using the Verisense ecosystem and Mesa.
-- 💡 **Innovator**: Lead Organizer for **Electrothon 8.0**, bridging the gap between student developers and industry.
-- 🔍 **Tech Explorer**: From forensic investigations to hackathon-winning fintech solutions.
+### Your trades, in your glasses
 
-## 🛠️ Tech Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Mesa-FF4B4B?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-</p>
+<a href="https://youtu.be/yrlkeYx4UmQ"><img alt="Tripwire's glasses display closing a quarter of an ETH position: position, confirm, sending, filled" src="https://raw.githubusercontent.com/Tejasv-Singh/Tejasv-Singh/main/tripwire.gif" width="100%"></a>
 
-### Tools & Technologies
-- 🤖 **AI/ML**: pandas, NumPy, Scikit-learn, Mesa (ABM), Reinforcement Learning
-- 🔧 **Hardware/Systems**: ArduPilot, RTOS, Power Electronics
-- 💻 **OS**: Linux-based systems (I use Arch btw)
+**[Tripwire](https://github.com/Tejasv-Singh/tripwire)** shows traders their open positions on Even Realities G2 smart glasses, warns them before liquidation, and cuts risk in two taps. I went from idea to live testnet orders in a week. The loop above is the first live close, running in the glasses simulator.
 
-## 📚 Featured Projects
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-</div>
+Moments later, my test script closed the rest of the position by mistake. I switched live orders off, [wrote up what happened](https://github.com/Tejasv-Singh/tripwire/blob/main/docs/BUILD_LOG.md), and ran it again with a check before every tap. [Watch the demo](https://youtu.be/yrlkeYx4UmQ).
 
-- 🧠 **Nexora**: A Quant-driven Reinforcement Learning system for IPO allocation (🥈 Hack on Hills Winner).
-- 🤝 **DealFlow**: An autonomous Agent-to-Agent system for sponsorship outreach built on Verisense.
-- 💳 **Eco-Credit Nexus**: Multi-agent loan approval system for the Digital Innovation Challenge '25.
-- 📊 **Williams Strategy Deck**: The "Sprint VIX" app for software teams (Atlassian Codegeist '25).
-- ⚡ **Electrothon 8.0**: Lead Organizer for one of the India's largest hackathons.
+### A line break took my app down
 
-## 🎯 Goals for 2026
-- 📈 Deepen expertise in Stochastic Calculus, Market Microstructure & Algorithmic Trading
-- 💼 Make great Opensource contributions. 
-- 🏆 Execute a massive **Electrothon 8.0** in March
-- 📐 Become a Math Maniac along with a CodeForces Maniac
+**[Distill](https://github.com/Tejasv-Singh/Distill)** turns any website into a document, spreadsheet, slide deck or written report. I deployed it on Vercel, then a database address pasted with a stray line break took it offline. After that, stray quotation marks did it again. Now the app cleans up both, and explains any setting it can't use instead of crashing.
 
-## 💡 Beyond Tech
-- 🎭 Cultural Fest Leadership in **Hillfair**
-- 💃 Dance and Choreography with **Rhythmeecz**
-- 🌟 Open Source contributor (Mesa Project & SWoC)
+### 560 milliseconds became 4
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="500">
-</div>
+For Google Summer of Code 2026, [Mesa](https://github.com/mesa/mesa) picked 3 contributors from 229 proposals, and I was one of them. I [redesigned](https://github.com/mesa/mesa-geo/discussions/327) how its map extension, [mesa-geo](https://github.com/mesa/mesa-geo), stores raster data. With the cell filter I built on top, averaging part of a 250,000-cell map takes 4 ms, against 560 ms in a Python loop.
 
-## 🌱 Fun Facts
-- 🔌 Always tinkering with electronics and inverters
-- 🧘‍♂️ Deep into mysticism, yoga, and sadhana
-- 🕺 I dance; or better to say, I dance *well*.
+Then came the part nobody claps for. I cleaned up three example models my next change would have broken, wrote a guide, and caught three silent compatibility breaks in my own work. I've merged pull requests across Mesa's repositories, and I've reviewed multiple pull requests from other contributors.
 
----
+### Monkeys steal a third of our lunches
 
-## 📊 GitHub Analytics
+<a href="https://github.com/Tejasv-Singh/monkey-menace-mesa"><img alt="A simulation of ten students carrying lunch from classrooms to the hostel while five monkeys try to steal it" src="https://raw.githubusercontent.com/Tejasv-Singh/Tejasv-Singh/main/monkeys.svg" width="100%"></a>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tejasv-Singh&theme=radical&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <br/>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=Tejasv-Singh&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="Tejasv's Github Stats" height="160" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejasv-Singh&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top Languages" height="160" />
-  </a>
-</div>
+I taught data analytics to 77 juniors over two years, first in my second year and again in my third. In one workshop we modelled a real campus problem: [monkeys that rob students](https://github.com/Tejasv-Singh/monkey-menace-mesa) on the walk back to the hostel.
 
----
+Over 1,000 runs of the simulation, five monkeys stole 32% of the lunches from ten students. With thirty students walking, that fell to 16%. Walk in a crowd.
 
-## 📫 Connect With Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/tejasv-singh-hada/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://x.com/tejasv_hada">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white">
-  </a>
-  <a href="mailto:tejasvhada1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
+### I won a hackathon, then came back to run it
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tejasv-Singh&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
-</div>
+I entered Electrothon 6.0 as a beginner and won Best Beginner and the Joget track. Two editions later I co-led Electrothon 8.0, with Google DeepMind as title sponsor. Now I'm helping the next team prepare 9.0.
+
+I also came 1st in the institute round of Smart India Hackathon 2025, 2nd at Hack on Hills 2025, won a track at Andromeda StellarScape, and reached the worldwide top 10 in the Digital Innovation Challenge 2025 finance track with Eco-Credit Nexus.
+
+### What I work with
+
+- **Languages:** Python first, then TypeScript, JavaScript, C++ and SQL
+- **Data and simulation:** NumPy, pandas, scikit-learn, Mesa, reinforcement learning
+- **Apps:** FastAPI, React, PostgreSQL, Docker, Vercel
+- **Hardware:** power electronics, ArduPilot, RTOS
+
+### Other experiments
+
+- **[Sprint VIX](https://github.com/Tejasv-Singh/Williams-Strategy-Deck-Sprint-VIX-):** The stock market has a fear index, so I built one for software teams. This Jira app prototype scores how shaky a sprint looks, then simulates it 1,000 times to estimate the chance of missing the deadline. Made for Atlassian Codegeist 2025 as the Williams Strategy Deck.
+- **[Eco-Credit Nexus](https://github.com/Tejasv-Singh/Eco-Credit-Nexus):** Four agents review a business loan together. One checks the data, one scores sustainability, one scores financial risk, and the last makes the call.
+- **[Rumour-to-Relief](https://github.com/Tejasv-Singh/Otari_chat):** I simulated a flood in Kullu with AI models playing the villagers and officials. With three model families, sending every kind of warning worked best. With the fourth, a plain SMS did. [Watch the recorded runs](https://tejasv-singh.github.io/Otari_chat/).
+- **[ee-bench-sim](https://github.com/Tejasv-Singh/ee-bench-sim):** I hid a power circuit behind simulated lab instruments and asked AI models to measure it. One got the power factor right to three decimals, then got its direction backwards.
+- **[DealFlow](https://github.com/Tejasv-Singh/DealFlow):** Agents that research sponsors, write the outreach, watch for replies and book the meeting.
+- **Trading models:** A [limit order book environment](https://github.com/Tejasv-Singh/lob_gym), a [Kalman filter for volatility](https://github.com/Tejasv-Singh/kalman-filter), and [Nexora](https://github.com/Tejasv-Singh/RL_agent_IPO), which learns how to split capital across IPOs.
+
+### Off the clock
+
+I dance with Rhythmeecz, the college dance club, and I dance *well*. I tinker with inverters, I'm deep into mysticism, yoga and sadhana, and I use Arch btw.
