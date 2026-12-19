@@ -9,7 +9,7 @@
 
 <sub>A flood model, <a href="header.py">run in Mesa</a>. Everyone makes it.</sub>
 
-I'm Tejasv. I take a feature from idea to production, and I own what happens next, including the part where it breaks.
+I'm Tejasv. I take a feature from idea to production, and I own what happens next.
 
 I'm a final-year electrical engineering student at NIT Hamirpur. I want to join a small startup early, work remotely, and be the person a feature belongs to. If you're building one, [email me](mailto:tejasvhada1@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/tejasv-singh-hada/) or [X](https://x.com/tejasv_hada).
 
@@ -28,25 +28,26 @@ I'm a final-year electrical engineering student at NIT Hamirpur. I want to join 
 
 <sub>Most cards replay real runs or data from the project. Click one to open it.</sub>
 
-### What happened next
+### Wins
 
-**My test script closed a trade I didn't ask it to.** Moments after Tripwire's first live close on the testnet, it sold the rest of the position. I switched live orders off, [wrote up what happened](https://github.com/Tejasv-Singh/tripwire/blob/main/docs/BUILD_LOG.md), and ran it again with a check before every tap. [Watch the demo](https://youtu.be/yrlkeYx4UmQ).
+**Picked from 229 proposals for Google Summer of Code 2026.** Mesa chose 3 contributors, and I was one of them. I [redesigned](https://github.com/mesa/mesa-geo/discussions/327) how its map library stores data, and built a cell filter that does in 4 ms what takes a Python loop 560 ms. I've merged pull requests across Mesa's repositories and reviewed multiple pull requests from other contributors.
 
-**A line break took Distill down.** It was in a pasted database address. Then stray quotation marks did it again. Now the app cleans up both, and explains any setting it can't use instead of crashing.
+**Won two prizes at Electrothon, then came back to lead it.** I took Best Beginner and the Joget track at Electrothon 6.0, then co-led 8.0 with Google DeepMind as title sponsor.
 
-**mesa-geo got the part nobody claps for.** Mesa picked 3 contributors from 229 proposals for Google Summer of Code 2026, and I was one of them. After [redesigning](https://github.com/mesa/mesa-geo/discussions/327) how the library stores map data, I cleaned up three example models my next change would have broken, wrote a guide, and caught three silent compatibility breaks in my own work. I've merged pull requests across Mesa's repositories, and reviewed multiple pull requests from other contributors.
+**Idea to live testnet orders in one week.** Tripwire lets traders cut risk from smart glasses in two taps, and every order passes a safety check before it's sent. [Watch the demo](https://youtu.be/yrlkeYx4UmQ).
 
-**The monkeys became a lesson.** I taught data analytics to 77 juniors over two years, and in one workshop we modelled the monkeys that rob students on campus. Over 1,000 runs, five monkeys stole 32% of the lunches from ten students, but only 16% when thirty walked together. Walk in a crowd.
+**Built and deployed an AI web app that checks its own work.** Distill flags any extracted value that doesn't appear word for word on the original page.
 
-**I won a hackathon, then came back to run it.** I won Best Beginner and the Joget track at Electrothon 6.0, then co-led Electrothon 8.0 with Google DeepMind as title sponsor. Now I'm helping the next team prepare 9.0.
+**Taught data analytics to 77 juniors over two years.** In one workshop, they built a monkey simulation like the one above.
 
-### Also on the shelf
+**More hackathon results.** 1st in the institute round of Smart India Hackathon 2025, 2nd at Hack on Hills 2025, a track win at Andromeda StellarScape, and worldwide top 10 in the Digital Innovation Challenge 2025 finance track.
 
-- **Hackathons:** 1st in the institute round of Smart India Hackathon 2025, 2nd at Hack on Hills 2025, a track win at Andromeda StellarScape, and worldwide top 10 in the Digital Innovation Challenge 2025 finance track
-- **More projects:** [Eco-Credit Nexus](https://github.com/Tejasv-Singh/Eco-Credit-Nexus) (four agents review a business loan), [DealFlow](https://github.com/Tejasv-Singh/DealFlow) (agents that chase event sponsors), [Nexora](https://github.com/Tejasv-Singh/RL_agent_IPO) (splits capital across IPOs) and a [Kalman filter for volatility](https://github.com/Tejasv-Singh/kalman-filter)
+### Toolkit and more projects
+
 - **Languages:** Python first, then TypeScript, JavaScript, C++ and SQL
 - **Tools:** NumPy, pandas, scikit-learn, Mesa, reinforcement learning, FastAPI, React, PostgreSQL, Docker, Vercel
 - **Hardware:** power electronics, ArduPilot, RTOS
+- **More projects:** [Eco-Credit Nexus](https://github.com/Tejasv-Singh/Eco-Credit-Nexus) (four agents review a business loan), [DealFlow](https://github.com/Tejasv-Singh/DealFlow) (agents that chase event sponsors), [Nexora](https://github.com/Tejasv-Singh/RL_agent_IPO) (splits capital across IPOs) and a [Kalman filter for volatility](https://github.com/Tejasv-Singh/kalman-filter)
 
 ### Off the clock
 
