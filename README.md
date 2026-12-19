@@ -67,7 +67,7 @@ I also gave map layers names, built a filter that reads like ordinary Python but
 
 ### About me
 
-I grew up in Una, Himachal Pradesh. I got into open source by turning up: I joined Mesa's weekly developer calls in June 2025, started reading and reviewing pull requests that autumn, and had my first ones merged in December. A few months later, Mesa picked me for Google Summer of Code.
+I got into open source by turning up: I joined Mesa's weekly developer calls in June 2025, started reading and reviewing pull requests that autumn, and had my first ones merged in December. A few months later, Mesa picked me for Google Summer of Code.
 
 I like problems where code meets the real world, which is why my projects are about floods, power circuits, markets and monkeys.
 
@@ -77,7 +77,7 @@ Off the clock, I dance with Rhythmeecz, the college dance club, and I dance *wel
 
 ### Toolkit
 
-- **Languages:** Python first, then TypeScript, JavaScript, C++ and SQL
+- **Languages:** Python, C++, TypeScript, JavaScript, Rust, Solana and SQL
 - **Tools:** NumPy, pandas, scikit-learn, Mesa, reinforcement learning, FastAPI, React, PostgreSQL, Docker, Vercel
 - **Hardware:** power electronics, ArduPilot, RTOS
 - **More projects:** [Eco-Credit Nexus](https://github.com/Tejasv-Singh/Eco-Credit-Nexus) (four agents review a business loan), [DealFlow](https://github.com/Tejasv-Singh/DealFlow) (agents that chase event sponsors), [Nexora](https://github.com/Tejasv-Singh/RL_agent_IPO) (splits capital across IPOs) and a [Kalman filter for volatility](https://github.com/Tejasv-Singh/kalman-filter)
